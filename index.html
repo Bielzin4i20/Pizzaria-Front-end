@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pizzaria Bella Vista - As melhores pizzas artesanais da cidade. Delivery rápido, ingredientes frescos e sabor inesquecível!">
+    <meta name="keywords" content="pizzaria, delivery pizza, pizza artesanal, pizzaria local, comida italiana">
+    <meta name="author" content="Pizzaria Bella Vista">
+    <meta property="og:title" content="Pizzaria Bella Vista - Pizza Artesanal de Qualidade">
+    <meta property="og:description" content="As melhores pizzas da cidade com ingredientes frescos e delivery rápido">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=1200">
+    <meta property="og:url" content="https://pizzariabellavista.com.br">
+    <title>Pizzaria Bella Vista - Pizza Artesanal de Qualidade</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header com Menu Fixo -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-pizza-slice"></i>
+                <span>Bella Vista</span>
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Início</a></li>
+                    <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                    <li><a href="#promocoes" class="nav-link">Promoções</a></li>
+                    <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Botões de Contato Rápido Mobile -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/5561999018673" target="_blank" class="float-btn whatsapp" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://maps.google.com/?q=Seu+Endereço+Aqui" class="float-btn maps" aria-label="Google Maps">
+            <i class="fas fa-map-marker-alt"></i>
+        </a>
+    </div>
+
+    <!-- Banner Principal -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text animate-fade-in">
+                <h1>Pizza Artesanal de<br><span class="highlight">Qualidade Excepcional</span></h1>
+                <p>Ingredientes frescos, massa fininha e crocante, e sabores que vão conquistar seu paladar. Faça seu pedido agora!</p>
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+                    <a href="https://wa.me/5561999018673" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-whatsapp"></i>
+                        Fazer Pedido
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image animate-slide-right">
+                <img src="img/Desing Sábado dia de pizza divertido vermelho e amarelo.svg" alt="Pizza artesanal da Pizzaria Bella Vista">
+            </div>
+        </div>
+        <div class="hero-bg"></div>
+    </section>
+
+    <!-- Seção de Cardápio -->
+    <section id="cardapio" class="menu-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Nosso Cardápio</h2>
+            <p class="section-subtitle animate-fade-in">Pizzas artesanais preparadas com amor e ingredientes selecionados</p>
+            
+            <div class="menu-grid">
+                <div class="menu-card animate-fade-in">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=400" alt="Margherita Especial">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Margherita Especial</h3>
+                        <p>Molho de tomate artesanal, mussarela de búfala, manjericão fresco e azeite extra virgem</p>
+                        <span class="price">R$ 42,90</span>
+                        <button class="add-to-cart" data-product="Margherita Especial" data-price="42.90">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400" alt="Pepperoni Premium">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Pepperoni Premium</h3>
+                        <p>Pepperoni importado, mussarela especial, cebola caramelizada e orégano fresco</p>
+                        <span class="price">R$ 48,90</span>
+                        <button class="add-to-cart" data-product="Pepperoni Premium" data-price="48.90">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Quatro Queijos">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Quatro Queijos</h3>
+                        <p>Mussarela, gorgonzola, parmesão e catupiry em perfeita harmonia de sabores</p>
+                        <span class="price">R$ 45,90</span>
+                        <button class="add-to-cart" data-product="Quatro Queijos" data-price="45.90">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=400" alt="Portuguesa da Casa">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Portuguesa da Casa</h3>
+                        <p>Presunto, mussarela, ovos, cebola, azeitonas e orégano - um clássico irresistível</p>
+                        <span class="price">R$ 46,90</span>
+                        <button class="add-to-cart" data-product="Portuguesa da Casa" data-price="46.90">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=400" alt="Frango com Catupiry">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Frango com Catupiry</h3>
+                        <p>Frango desfiado temperado, catupiry cremoso, milho verde e azeitonas pretas</p>
+                        <span class="price">R$ 44,90</span>
+                        <button class="add-to-cart" data-product="Frango com Catupiry" data-price="44.90">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card animate-fade-in">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400" alt="Calabresa Especial">
+                    </div>
+                    <div class="menu-content">
+                        <h3>Calabresa Especial</h3>
+                        <p>Linguiça calabresa fatiada, cebola roxa, mussarela e pimentão verde crocante</p>
+                        <span class="price">R$ 43,90</span>
+                        <button class="add-to-cart" data-product="Calabresa Especial" data-price="43.90">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Promoções -->
+    <section id="promocoes" class="promotions-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Promoções Relâmpago</h2>
+            
+            <div class="promotion-card animate-pulse">
+                <div class="promotion-badge">OFERTA DO DIA</div>
+                <div class="promotion-content">
+                    <h3>Compre 2 pizzas grandes e ganhe 1 broto GRÁTIS!</h3>
+                    <p>Aproveite esta super oferta válida apenas hoje</p>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span id="hours">23</span>
+                            <span class="label">horas</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="minutes">59</span>
+                            <span class="label">min</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="seconds">59</span>
+                            <span class="label">seg</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/5561999018673" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i>
+                        Aproveitar Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Avaliações -->
+    <section id="avaliacoes" class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">O que nossos clientes dizem</h2>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Melhor pizza da região! Massa fininha e crocante, ingredientes frescos e atendimento impecável. Já virou nosso lugar favorito para pedir."</p>
+                        <div class="client-info">
+                            <strong>Maria Silva</strong>
+                            <span>Cliente há 2 anos</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Entrega super rápida e a pizza chega quentinha! A de quatro queijos é simplesmente divina. Recomendo muito!"</p>
+                        <div class="client-info">
+                            <strong>João Pedro</strong>
+                            <span>Cliente há 1 ano</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Atendimento excelente e pizzas com sabores únicos. A Margherita especial é de outro mundo! Parabéns pela qualidade."</p>
+                        <div class="client-info">
+                            <strong>Ana Costa</strong>
+                            <span>Cliente há 6 meses</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next" id="next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="carousel-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horário de Funcionamento -->
+    <section class="hours-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Horário de Funcionamento</h2>
+            
+            <div class="hours-grid">
+                <div class="hours-card animate-fade-in">
+                    <i class="fas fa-clock"></i>
+                    <h3>Segunda a Quinta</h3>
+                    <p>18:00 - 23:00</p>
+                </div>
+                
+                <div class="hours-card animate-fade-in">
+                    <i class="fas fa-clock"></i>
+                    <h3>Sexta e Sábado</h3>
+                    <p>18:00 - 00:00</p>
+                </div>
+                
+                <div class="hours-card animate-fade-in">
+                    <i class="fas fa-clock"></i>
+                    <h3>Domingo</h3>
+                    <p>18:00 - 22:30</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa e Contato -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in">Onde Estamos</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info animate-fade-in">
+                    <h3>Entre em Contato</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Rua das Flores, 123 - Centro<br>Seu Bairro - Cidade/UF</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>(61)9 9901-8673</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contato@pizzariabellavista.com.br</span>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5561999018673" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="map-container animate-fade-in">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.20183681494!2d-46.65444132400478!3d-23.564617478807544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pizzaria Bella Vista</h3>
+                    <p>As melhores pizzas artesanais da cidade, preparadas com ingredientes frescos e muito amor.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#promocoes">Promoções</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5561999018673" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pizzaria Bella Vista. Todos os direitos reservados.</p>
+                <p>CNPJ: 00.000.000/0000-00 <br> Desenvolvido por <a href="https://bielzin4i20.github.io/Card-Profissional/">Gabriel Lucas &#x2190;</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+<!--
+             .--,       .--,
+            ( (  \.---./  ) )
+             '.__/o   o\__.'
+                {=  ^  =}
+                 >  -  <
+  _____________.""`-----`""._____________
+ /                                       \
+ |   Desenvolvido por Gabriel Lucas 🐭   |
+ \_______________________________________/
+-->
